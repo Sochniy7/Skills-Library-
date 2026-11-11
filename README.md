@@ -9,6 +9,7 @@
 | Платформа | Skill | Что делает | Статус |
 | --- | --- | --- | --- |
 | Claude Fable 5.2 | **[Fable 5.2 Operator](.claude/skills/fable52-operator/)** | Исследования, код, документы, CG-продакшен, проверка результата | Готов по структуре; не проверен в Claude |
+| Universal | **[Motion Design Judgment](.claude/skills/motion-design-judgment/)** | Визуальные решения для моушн-дизайна: камера, переходы, тайминг, композиция и критика анимации | Структура проверена; практический тест не проводился |
 
 ## Где лежат файлы
 
@@ -23,6 +24,9 @@ Skills-Library-/
                 ├── workflows.md
                 ├── prompt-patterns.md
                 └── provenance.md
+        └── motion-design-judgment/       ← отдельный Skill
+            ├── SKILL.md
+            └── references/                ← 8 тематических справочников
 ```
 
 [Открыть основной файл Skill](.claude/skills/fable52-operator/SKILL.md)
