@@ -11,6 +11,7 @@
 | Claude Fable 5.2 | **[Fable 5.2 Operator](.claude/skills/fable52-operator/)** | Исследования, код, документы, CG-продакшен, проверка результата | Готов по структуре; не проверен в Claude |
 | Universal | **[Motion Design Judgment](.claude/skills/motion-design-judgment/)** | Визуальные решения для моушн-дизайна: камера, переходы, тайминг, композиция и критика анимации | Структура проверена; практический тест не проводился |
 | Universal | **[Thinking Agent System Builder](.claude/skills/thinking-agent-system-builder/)** | Построение думающих агентских систем: минимальный контекст, сохранение намерения, самостоятельное мышление, независимая проверка и обучение | Структура проверена; практический тест не проводился |
+| Universal | **[Agent System Architecture](.claude/skills/agent-system-architecture/)** | Архитектурное проектирование до реализации: требования, исследование, выбор подхода, роли, workflow, инструменты, структура и приёмка | Структура проверена; практический тест не проводился |
 
 ## Где лежат файлы
 
@@ -28,7 +29,9 @@ Skills-Library-/
         ├── motion-design-judgment/       ← отдельный Skill
         │   ├── SKILL.md
         │   └── references/                ← 8 тематических справочников
-        └── thinking-agent-system-builder/
+        ├── thinking-agent-system-builder/
+        │   └── SKILL.md
+        └── agent-system-architecture/
             └── SKILL.md
 ```
 
