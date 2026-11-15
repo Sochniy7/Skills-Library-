@@ -14,6 +14,8 @@ Choose one primary throughline. A secondary one is optional.
 
 Whatever you choose, most transitions should be *expressions* of the throughline. Examples: the hero object carries the handoff, the camera moves through the shared world, or the recurring shape becomes the next frame.
 
+Continuity does not require one unbroken shot or one literal world. Connect shots through direction of motion, scale, eye-trace, a shared form or a motivated match cut. Prefer a clear cut over elaborate continuous travel when the cut states the relationship better.
+
 ## Story structure for short pieces
 
 A dependable arc for product and brand work, to adapt and not to fill in mechanically:

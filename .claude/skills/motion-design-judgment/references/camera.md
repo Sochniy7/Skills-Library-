@@ -22,7 +22,7 @@ Starting close and pulling back ("reveal") is especially strong for interface wo
 The single biggest difference between a camera that feels professional and one that feels mechanical is its speed over time.
 
 - **Fast attack, long release.** The move gets up to speed quickly, then spends most of its duration decelerating, in a long, soft ease-out. The viewer feels the intent at once and then has time to settle and read. Strong out-curves such as exponential or high-power ease-outs, or critically damped springs, produce this.
-- **Don't brake to zero mid-story.** While the piece is still unfolding, let the camera keep a small residual drift at the end of a move. Then blend that drift into the next move instead of stopping and restarting. The feeling is "it floats and never quite stops". A dead stop followed by a new start reads as two separate, mechanical events.
+- **Connect moves when the story calls for it.** Compatible moves can blend residual velocity rather than stop and restart mechanically. Do not maintain drift merely to show movement: a stable hold is stronger when the action or reading needs it. For a straightforward camera move, aim for one purposeful direction, one speed peak and a long deceleration; inspect the velocity profile when measurements are available.
 - **Avoid symmetrical ease-in-out for narrative moves.** A symmetrical curve accelerates slowly, which makes the move feel hesitant. It then stops completely, which makes it feel final. It suits a deliberate "A to B and done" gesture, not a flowing camera.
 - **Linear means robotic.** Constant speed suits only mechanical subjects, such as conveyors and scrolling tickers, or a very slow background drift where the start and end are off-screen.
 
@@ -55,7 +55,7 @@ A complex move takes time to read in its own right. In a long showcase there is 
 
 ## Living holds
 
-A hard freeze in the middle of a scene reads as "the animation broke" or "nothing is happening". A hold that never settles cannot be read. The answer is a living hold. The subject is still enough to read, while something very slow continues: a push of a few percent across the hold, a slight parallax drift in the background, or ambient light moving. The eye should never have to chase the text.
+A hard freeze can read as "the animation broke" when the scene needs life. A hold that never settles cannot be read. A living hold can help when its subtle motion has a job: a slight push, background parallax or ambient light. Do not add a barely visible drift merely to keep the camera active. The eye should never have to chase the text.
 
 Hold genuinely still when stillness is the point: a final logo, a payoff number, a moment of emphasis after a fast sequence, or when the subject's own motion is the show and a moving camera would compete with it.
 
@@ -69,6 +69,10 @@ Hold genuinely still when stillness is the point: a final logo, a payoff number,
 
 - Motion blur should match on-screen speed. It hides strobing on fast moves and makes them feel physical. Text should be sharp by the time it needs to be read.
 - Small rolls and tilts add dimension and energy. Large rolls disorient, so reserve them for a deliberate transition gesture.
+
+## Isolate camera judgment
+
+When camera and object movement compete, review the object action at stable framing first, then judge the camera against that action. A cut or match cut can preserve continuity more clearly than a long camera journey. For a simple move, check its direction and speed profile; an unmotivated reversal or barely visible multi-second drift is a sign to reconsider the move, not automatically to increase its amplitude.
 
 ## Failure modes
 

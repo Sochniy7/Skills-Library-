@@ -8,7 +8,7 @@ Timing is where motion becomes meaning. The same move at the wrong speed or with
 - **Ease-in (slow start, fast finish)** reads as departure or effort. Use it for things leaving, falling or being pulled away. It is rarely right for an entrance.
 - **Ease-in-out** reads as a deliberate, self-contained gesture from A to B. It suits UI-like moves, such as a toggle sliding or a panel opening. Chaining it for narrative motion makes the motion stop and start.
 - **Linear** reads as mechanical. It is right for machines, tickers and progress fills that are meant to feel mechanical. Elsewhere it feels unfinished.
-- **Springs and overshoot** read as physical and alive. A small overshoot gives energy and friendliness. A large or repeated bounce gives playfulness. Damping is a style choice. Pick one damping character for the piece and keep it consistent.
+- **Springs and overshoot** read as physical and alive. A small overshoot gives energy and friendliness. A large or repeated bounce gives playfulness. Damping is a style choice. Pick one damping character for the piece and keep it consistent. Reserve conspicuous jump or overshoot accents for key events that need them; in a short piece one or two may be enough. Repeated accents flatten the hierarchy.
 - **The curve's tail matters more than its head.** A long, soft deceleration is what makes motion feel expensive. Cutting the tail short so the motion "snaps" to rest makes it feel cheap, unless the snap is deliberate, for example to signal a click or a lock.
 
 ## Weight and physicality
@@ -29,6 +29,7 @@ When several elements enter, offset them in time. Do not move them in unison.
 - Large offsets read as a sequence, a list being built item by item. That is useful when order matters.
 - Stagger should follow reading order or spatial logic: top to bottom, centre outward, or along a connection. Random order looks like noise.
 - Stagger the *settle*, not only the start. Things that start together but land in a ripple feel organic.
+- Anchor group movement to one leading element; offsets and easing should follow its action. Connected elements and lines can carry the action themselves. Independent timing and bounce on every layer can destroy the perceived group.
 
 ## Holds and reading time
 
@@ -51,7 +52,7 @@ A hold is designed time for the viewer to take something in.
 
 - Words can arrive one at a time, typed or revealed, but the *idea* of the sentence must survive. Reveal in units of meaning, not in arbitrary letter chunks, unless the typing itself is the point.
 - One accent word per line, in colour, weight or style, gives the line a focal point. Accent everything and nothing is accented.
-- Enter blurred-to-sharp, or with a short rise and settle. Avoid long, floaty fades that leave text half-legible for long.
+- For small interface text, prefer a mask reveal that preserves sharp edges. A short rise and settle or blur-to-sharp may suit larger display type when motivated and readable; do not apply blur to every text entrance. Avoid long, floaty fades that leave text half-legible for long.
 - When a line changes into the next line, keep the anchor stable, for example the same baseline, the same position, or a word that stays. Then the eye does not have to re-acquire the text.
 
 ## Common timing faults

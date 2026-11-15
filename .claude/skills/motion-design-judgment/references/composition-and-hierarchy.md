@@ -8,6 +8,8 @@ A frame in motion has the same job as a still frame: show the viewer what matter
 - Rank the attention cues: **motion > change > contrast > size > position**. If decoration moves more than content, decoration wins the viewer's eye.
 - When a new hero takes over, the old one should visibly step back: it dims, defocuses, recedes or exits. Two heroes at full strength split attention and neither reads.
 
+Keep the hierarchy inside a moving group as well as across the frame. A leading element drives the gesture; linked elements follow it, and connection lines can carry the action. Stagger and overlap should clarify that relationship, not make each layer behave as a separate hero.
+
 ## Isolation: show less, more clearly
 
 Strong product and explainer work rarely shows everything at once. It isolates one piece, gives it the screen and time, and lets the viewer fully understand it.

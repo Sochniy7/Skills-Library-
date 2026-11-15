@@ -51,7 +51,7 @@ When you receive feedback, sort it into these bins first. "The camera is too jer
 1. **Name the job of the piece in one line**: who watches it, for how long, and what they should understand or feel at the end. A 20-second piece and a 90-second piece need different camera grammar, transition density and ambition.
 2. **Choose the throughline and a small transition vocabulary**: usually two to four transition types that share a logic, plus at most one "signature" moment. Write down why each fits.
 3. **Map attention, not just content.** For each beat, write what the viewer must look at, for how long, and what moves their eye there. If you cannot name the focal point, the frame isn't designed yet.
-4. **Show motion before polish.** Use a rough moving draft or animatic of the *whole* piece, or at least storyboard frames with transition phases, arrows and camera framing rectangles. Static key frames hide the problems that matter most: rhythm, direction changes, readability in motion, and how scenes join.
+4. **Show motion before polish.** Use a rough moving draft or animatic of the *whole* piece. Storyboard frames with transition phases, arrows and camera framing rectangles help plan it, but cannot establish approval of motion. Static key frames hide the problems that matter most: rhythm, direction changes, readability in motion, and how scenes join.
 5. **Review in motion, at speed, then frame by frame at transitions.** Run the diagnostics in [references/critique-and-revision.md](references/critique-and-revision.md). Fix causes, not symptoms.
 6. **Report honestly.** Say what you actually watched in motion and what you only inferred from stills.
 
@@ -72,5 +72,5 @@ When you receive feedback, sort it into these bins first. "The camera is too jer
 ## What this skill is not
 
 - Not a style guide. It will not tell you to use glass, dark mode or a particular ease. It tells you how to decide.
-- Not a production pipeline. Use your rendering or engine skill to build. Apply this one to the decisions.
+- Not a production pipeline. Use motion-production-pipeline, when available, for the staged production and approval process, and the appropriate rendering or engine skill to build. Apply this one to visual decisions.
 - Not a list of the user's past preferences. If a person states a preference, record it as **style** or a **context decision** for that project. Do not promote it to a fundamental.

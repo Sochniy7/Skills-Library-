@@ -12,6 +12,7 @@
 | Universal | **[Motion Design Judgment](.claude/skills/motion-design-judgment/)** | Визуальные решения для моушн-дизайна: камера, переходы, тайминг, композиция и критика анимации | Структура проверена; практический тест не проводился |
 | Universal | **[Thinking Agent System Builder](.claude/skills/thinking-agent-system-builder/)** | Построение думающих агентских систем: минимальный контекст, сохранение намерения, самостоятельное мышление, независимая проверка и обучение | Структура проверена; практический тест не проводился |
 | Universal | **[Agent System Architecture](.claude/skills/agent-system-architecture/)** | Архитектурное проектирование до реализации: требования, исследование, выбор подхода, роли, workflow, инструменты, структура и приёмка | Структура проверена; практический тест не проводился |
+| Universal | **[Motion Production Pipeline](.claude/skills/motion-production-pipeline/)** | Производство моушн-ролика: общий аниматик, объекты, камера, визуальный проход, технический контроль и сдача | Структура проверена; практический тест Skill не проводился |
 
 ## Где лежат файлы
 
@@ -31,8 +32,12 @@ Skills-Library-/
         │   └── references/                ← 8 тематических справочников
         ├── thinking-agent-system-builder/
         │   └── SKILL.md
-        └── agent-system-architecture/
-            └── SKILL.md
+        ├── agent-system-architecture/
+        │   └── SKILL.md
+        └── motion-production-pipeline/
+            ├── SKILL.md
+            └── references/
+                └── browser-rendering-qa.md
 ```
 
 [Открыть основной файл Skill](.claude/skills/fable52-operator/SKILL.md)

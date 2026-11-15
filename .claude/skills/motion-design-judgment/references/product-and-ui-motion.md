@@ -12,12 +12,12 @@ Presenting a real product, such as an app, a platform or a tool, is a special ca
 
 - Show one capability at a time, with enough screen and time to make it unmistakable. A complete product on screen is a picture. One feature lifted out and demonstrated is an explanation.
 - For each feature, find the **moment of change**: the click, the result appearing, the value updating, the item completing. Build the shot so the viewer is looking at that spot when it happens.
-- Show cause before effect: the user's action, then the system's response. If both happen at once, the viewer sees the effect but misses the cause, and with it the point.
+- Show cause before effect: the user's action, then the system's response. If both happen at once, the viewer sees the effect but misses the cause, and with it the point. Do not replay every repeated click or state change. Establish the action once, omit redundant repetitions and show the resulting state while keeping the causal relationship truthful.
 
 ## Interaction choreography
 
 - **Cursor and taps.** Use a cursor or touch indicator only where it explains agency ("the user does this"). Give it a believable path along an arc with deceleration onto the target. It must land precisely on the control it activates. A click deserves a small, crisp response: a press state or ripple, then the result.
-- **Typing.** Typed input sells "a person asked for this". Type at a readable but brisk pace, keep the field large enough to read, and let the camera drift gently with the text rather than holding rigidly or jumping.
+- **Typing.** Typed input sells "a person asked for this". Type at a readable but brisk pace, keep the field large enough to read, and keep the text stable enough to read; move the camera only when the move guides attention rather than merely adding activity.
 - **State transitions.** Reproduce the product's own state logic (checked, progressing, completed), then exaggerate it slightly in timing and material. Don't change its meaning.
 - **Data and numbers.** Counting up, filling bars and drawing lines give a sense of the system working. They must end on the true value and hold long enough to read it.
 - **Cross-highlighting.** When two panels relate, such as a field and its source or an input and its output, highlight the matching parts in sync. This shows a relationship no voiceover can match for clarity.

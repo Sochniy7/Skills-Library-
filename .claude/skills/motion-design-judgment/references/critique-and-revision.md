@@ -33,6 +33,10 @@ Feedback usually arrives as a feeling. Translate it into a mechanism before chan
 - Rework from the decision down, not from the pixels up. A transition that states the wrong relationship will not be saved by a better curve.
 - After a fix, re-watch the whole piece, not only the changed part. Local fixes often create new problems at the joints.
 
+## Preserve accepted decisions
+
+Treat feedback as a diagnosis of a problem, not necessarily the exact move to execute. Work on the named part and compare against the accepted version; do not silently change approved timing, camera, text or look elsewhere. When a necessary fix crosses that boundary, reopen the affected decision explicitly. Review the change in motion and check its impact on the whole piece.
+
 ## Using feedback without creating dogma
 
 Sort every piece of feedback into one of three kinds:
