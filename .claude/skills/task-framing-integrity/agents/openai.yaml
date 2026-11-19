@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Framing Integrity"
+  short_description: "Preserve intent, requirements, and delegation boundaries"
+  default_prompt: "Use $task-framing-integrity to turn these notes into a faithful task brief without inventing requirements or omitting constraints."
